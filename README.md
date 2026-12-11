@@ -9,7 +9,7 @@ Associate Technical Product Manager @ Cake by VPBank
 </h3>
 
 <p align="center">
-I help companies ship the right product on time — without wasting resources on unclear requirements.
+Sole product owner shipping a live-event ticketing platform end-to-end — from spec to production, no BA layer.
 </p>
 
 <br/>
@@ -32,42 +32,43 @@ I help companies ship the right product on time — without wasting resources on
 <br/>
 <hr/>
 
-<h2 align="center">💼 What I'm Doing Now</h2>
+<h2 align="center">💼 CTicket Platform — What I Own</h2>
 
 <div align="center">
 
-Sole Product Owner of the **CTicket Platform** at Cake by VPBank — a 7-engineer squad, no BA layer, specs written directly against engineering, data models, and compliance.
+**CTicket** is a four-surface live-event ticketing platform at Cake by VPBank: consumer web, SDK inside Cake's banking super-app, venue check-in app (iOS + Android), and role-based admin portal. I'm the sole PO for a 7-engineer Agile squad.
 
 <br/>
 
-🎫 Shipped 30+ features across on-sales (K-Star, T1 Vietnam Fanmeeting, VPBank Marathon) with **zero critical post-release incidents**  
-🔗 Owned CTicket's first external-provider integration — real-time inventory sync with **VinWonders (8Wonder)**  
-💳 Integrated dual payment gateways (Cake + Xendit) and an **OPES insurance partnership** end-to-end  
-📊 Built GA4/GTM event tracking and BI dashboards covering revenue, funnel, and partner KPIs
+🎫 Shipped the full product suite across **96 events** with **52 event-organiser partners** and **~99K customer accounts** — zero critical post-release incidents  
+⚡ Re-prioritised the roadmap in real time through high-stakes on-sales — **BigBang World Tour Vietnam** peaking at **2.16M req/min** with **126K concurrent users**, and **The Spark K-Star**, sold out in one week  
+📊 Built the platform's GA4/GTM event tracking from scratch and partnered with BI on revenue, funnel, and partner dashboards — **95% of shipped features instrumented**  
+🏅 Earned the **highest performance rating (S)** in the 2025 review cycle — 1 of 3 across a 30-person product org
 
 </div>
 
 <br/>
 
-<p align="center"><sub>📅 Cumulative since Mar 2025, CTicket Platform</sub></p>
+<p align="center"><sub>📅 Cumulative since Mar 2025</sub></p>
 
 <div align="center">
   <img src="https://img.shields.io/badge/GMV-238bn%2B_VND-2f5bff?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Revenue-8bn%2B_VND-2ea44f?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Accounts-99k%2B-a855f7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Features_Shipped-30%2B-ff5722?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Events-96-a855f7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Partners-52-ff5722?style=for-the-badge" />
 </div>
 
 <br/>
 <hr/>
 
-<h2 align="center">🎓 Background</h2>
+<h2 align="center">🎓 Background & Certifications</h2>
 
 <div align="center">
 
-BSc in E-Commerce, **University of Information Technology (VNU-HCM)** — GPA 8.83/10  
-🏆 Winner, Advanced Information Systems Contest (AISC 2023)  
-📄 Co-authored an AI-personalisation paper, published in Springer LNCS (2024)  
+🎓 BSc in E-Commerce, **University of Information Technology (VNU-HCM)** — GPA **8.83**/10, Senior Thesis **9.7**/10  
+📋 **Professional Scrum Product Owner II (PSPO II)** — Scrum.org, Nov 2026  
+📈 **Google Analytics Certification** — Google, Sep 2026  
+📄 Co-authored an AI-personalisation paper published in **Springer LNCS** (2024)  
 🌐 IELTS 6.5
 
 </div>
@@ -84,6 +85,8 @@ BSc in E-Commerce, **University of Information Technology (VNU-HCM)** — GPA 8.
   <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </div>
 
 <br/>
